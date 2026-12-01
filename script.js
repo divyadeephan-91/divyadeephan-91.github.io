@@ -3,139 +3,154 @@
    this PROFILE object. No HTML changes needed.
    ========================================================= */
 const PROFILE = {
-  name: "Your Name",
-  initials: "YN",
-  roles: ["LLM applications", "RAG pipelines", "AI agents", "ML systems"],
+  name: "Divya Mohan",
+  initials: "DM",
+  roles: ["semantic search", "RAG chatbots", "document AI pipelines", "data platforms"],
   tagline:
-    "AI engineer turning large language models and machine learning into reliable, production-grade products — from prototype to scale.",
-  resume: "assets/resume.pdf",
-  email: "you@example.com",
+    "AI Engineer delivering scalable data platforms and AI-powered solutions — semantic search, RAG-based NLP, OCR automation and ETL pipelines.",
+  // [TODO] Add a PDF résumé at assets/resume.pdf and set this to "assets/resume.pdf".
+  // While empty, the "Download résumé" button is hidden.
+  resume: "",
+  email: "divyadeephan@gmail.com",
 
   stats: [
-    { value: "4+", label: "Years in AI / ML" },
-    { value: "15+", label: "Models shipped" },
-    { value: "1M+", label: "Requests served / month" },
+    { value: "2 yrs", label: "AI engineering" },
+    { value: "73K+", label: "Records in semantic search" },
+    { value: "91s → 3–5s", label: "Search latency" },
   ],
 
   about: [
-    "I'm an <strong>AI engineer</strong> who loves the space where research meets real users. I design and ship systems built on <strong>LLMs, retrieval, and classical ML</strong> — with the evaluation, monitoring, and guardrails that make them trustworthy.",
-    "Recently I've focused on <strong>agentic workflows</strong>, <strong>retrieval-augmented generation</strong>, and <strong>fine-tuning</strong> smaller models to cut cost and latency without losing quality.",
-    "Outside of work you'll find me reading papers, contributing to open source, and experimenting with whatever model dropped this week.",
+    "I'm an <strong>AI Engineer</strong> building <strong>semantic search, RAG-based NLP and document automation</strong> systems that deliver measurable business outcomes — from a hybrid search engine over 73K+ product records to an OCR pipeline that cut certificate validation from ~3 months to ~1 day.",
+    "I work hands-on with <strong>LangChain, LangGraph, Hugging Face Transformers, FAISS, Qdrant, Ollama and AWS Bedrock / Textract</strong>, backed by strong <strong>SQL</strong> and BI skills in Power BI, Apache Superset and Cube.js. I also mentor junior developers and have trained an intern on analytics tools.",
+    "Before AI, I spent three years as an <strong>Associate Research Analyst</strong> for Nasdaq OMX and Thomson Reuters, where I was awarded <strong>Best Performer by NASDAQ OMX</strong> for data quality. I'm a <strong>Gold Medalist (39th rank)</strong> in B.E. Computer Science from Anna University and hold an Advanced Certification in Data Science and AI from IIT Madras.",
   ],
 
-  // category must match one of the filters below
+  // Company projects: source code is not public, so github/demo links are empty.
   projects: [
     {
-      title: "Enterprise RAG Assistant",
+      title: "Hybrid Semantic Product Search",
       icon: "🔎",
-      category: "LLM",
+      category: "Search",
       description:
-        "Retrieval-augmented chat assistant over 50k internal documents with hybrid search, re-ranking, citations and an automated evaluation suite.",
-      impact: "↓ 60% support ticket volume",
-      tags: ["Python", "LangGraph", "pgvector", "FastAPI"],
-      github: "https://github.com/",
+        "Hybrid semantic search and classification engine for 73K+ UNSPSC product records, combining FAISS vector search, BAAI embeddings, fuzzy matching and trigram indexing to shrink the search space without losing accuracy.",
+      impact: "Latency ~91s → 3–5s · 80% less manual data intervention",
+      tags: ["Python", "FAISS", "Sentence Transformers", "RapidFuzz", "FastAPI"],
+      github: "",
       demo: "",
     },
     {
-      title: "Multi-Agent Research Copilot",
-      icon: "🤖",
-      category: "Agents",
-      description:
-        "Tool-using agents that plan, browse, and synthesize market research reports, with human-in-the-loop review and trace-level observability.",
-      impact: "Reports in 10 min vs. 2 days",
-      tags: ["Claude API", "MCP", "TypeScript", "Langfuse"],
-      github: "https://github.com/",
-      demo: "https://example.com",
-    },
-    {
-      title: "Domain LLM Fine-Tuning",
-      icon: "🧠",
-      category: "LLM",
-      description:
-        "LoRA fine-tuned an open 8B model on domain data for structured extraction, matching a frontier model on accuracy at a fraction of the cost.",
-      impact: "↓ 85% inference cost",
-      tags: ["PyTorch", "PEFT", "vLLM", "W&B"],
-      github: "https://github.com/",
-      demo: "",
-    },
-    {
-      title: "Document Intelligence Pipeline",
+      title: "OCR Certificate Validation",
       icon: "📄",
-      category: "Vision",
+      category: "Document AI",
       description:
-        "OCR + layout-aware model pipeline that extracts fields from invoices and IDs, with confidence scoring and human review routing.",
-      impact: "98.2% field accuracy",
-      tags: ["Vision LLMs", "OpenCV", "Celery", "AWS"],
-      github: "https://github.com/",
+        "OCR pipeline that extracts fields from unstructured certificate documents and validates them against structured records, automating 3 of 9 certificate types.",
+      impact: "Turnaround ~3 months → ~1 day · ~90% data accuracy",
+      tags: ["AWS Textract", "Tesseract", "Regex", "Python"],
+      github: "",
       demo: "",
     },
     {
-      title: "Churn Prediction Platform",
-      icon: "📈",
-      category: "ML",
+      title: "Natural-Language Procurement Search",
+      icon: "💬",
+      category: "LLM",
       description:
-        "End-to-end ML platform with feature store, gradient-boosted models, SHAP explanations and automated retraining on drift.",
-      impact: "+12% customer retention",
-      tags: ["XGBoost", "MLflow", "Airflow", "SQL"],
-      github: "https://github.com/",
+        "Procurement search engine using Llama 3.1 for natural-language queries, with hybrid retrieval (keyword, FAISS semantic search, fuzzy matching) and a secure intent-to-SQL layer using parameterized queries.",
+      tags: ["Llama 3.1", "LangChain", "FAISS", "SQL"],
+      github: "",
       demo: "",
     },
     {
-      title: "LLM Eval Harness",
-      icon: "🧪",
-      category: "MLOps",
+      title: "RAG-Based Chatbot",
+      icon: "🤖",
+      category: "LLM",
       description:
-        "Open-source toolkit for regression-testing prompts and models with LLM-as-judge, golden datasets and CI integration.",
-      impact: "⭐ 400+ GitHub stars",
-      tags: ["Python", "pytest", "GitHub Actions", "Docker"],
-      github: "https://github.com/",
+        "Knowledge-base chatbot on a local LLM with a chunk-and-embed ingestion pipeline, a fallback that avoids hallucinated answers when no relevant match is found, and Redis-backed conversation history.",
+      tags: ["Ollama", "Qdrant", "Sentence Transformers", "Redis", "FastAPI"],
+      github: "",
+      demo: "",
+    },
+    {
+      title: "AI-Powered Automated Reporting",
+      icon: "📬",
+      category: "Automation",
+      description:
+        "Scheduled system that pulls data from SQL databases and Google Sheets, generates reports with LLM-written summaries, updates Sheets and emails the results.",
+      tags: ["Python", "Ollama", "Google Sheets API", "MySQL", "SMTP"],
+      github: "",
+      demo: "",
+    },
+    {
+      title: "Public-Sector Analytics Platform",
+      icon: "📊",
+      category: "Analytics",
+      description:
+        "Analytics layer for procurement, vendor classification and financial reporting across a parent organization and its subsidiaries: SQL Server views, Cube.js multi-dimensional schemas and Superset KPI dashboards.",
+      impact: "Sub-second dashboard load times",
+      tags: ["SQL Server", "Cube.js", "Apache Superset", "Power BI"],
+      github: "",
       demo: "",
     },
   ],
 
   experience: [
     {
-      date: "2024 — Present",
+      date: "Jan 2025 — Present",
       role: "AI Engineer",
-      company: "Company Name",
+      company: "Business Gateways International",
       points: [
-        "Lead development of LLM-powered features used by thousands of customers daily.",
-        "Built the RAG and agent platform, including evaluation, guardrails and cost monitoring.",
-        "Mentor engineers on prompt engineering, evals and production ML best practices.",
+        "Built a hybrid semantic search engine for 73K+ product records, cutting search latency from ~91s to 3–5s.",
+        "Automated certificate validation with OCR (AWS Textract, Tesseract), reducing turnaround from ~3 months to ~1 day.",
+        "Developed RAG and natural-language search applications on local and hosted LLMs, plus AI-summarized automated reporting.",
+        "Designed analytics views, Cube.js schemas and Superset dashboards for executive reporting.",
+        "Mentor junior developers; trained an intern on analytics tools.",
       ],
     },
     {
-      date: "2022 — 2024",
-      role: "Machine Learning Engineer",
-      company: "Previous Company",
+      date: "May 2013 — May 2016",
+      role: "Associate Research Analyst",
+      company: "Nasdaq OMX & Thomson Reuters",
       points: [
-        "Designed and deployed NLP and forecasting models serving real-time predictions.",
-        "Set up MLOps pipelines (training, registry, CI/CD, monitoring) cutting release time by 70%.",
+        "Researched media-industry editorial contacts for PR firms and enterprise clients, producing analytical reports.",
+        "Tracked contact data and surfaced trends with SQL Server and Excel; kept records accurate and complete across reporting cycles.",
+        "Awarded Best Performer by NASDAQ OMX for consistently high data quality.",
       ],
     },
     {
-      date: "2021 — 2022",
-      role: "Data Scientist",
-      company: "First Company",
+      date: "Certifications · 2024",
+      role: "Data Science & AI",
+      company: "IIT Madras · Intellipaat",
       points: [
-        "Built analytics and classification models that informed product and pricing decisions.",
+        "Advanced Certification in Data Science and AI — IIT Madras",
+        "Professionally Certified in Power BI — Intellipaat",
+        "Microsoft SQL Certification — Intellipaat",
+      ],
+    },
+    {
+      date: "Graduated 2012",
+      role: "B.E. Computer Science",
+      company: "Anna University",
+      points: [
+        "First Class with Distinction · 8.5 CGPA",
+        "Gold Medalist — 39th University Rank",
       ],
     },
   ],
 
   skills: [
-    { group: "LLMs & GenAI", icon: "✨", items: ["Claude / GPT APIs", "RAG", "Agents & tool use", "MCP", "Prompt engineering", "Fine-tuning (LoRA)", "Evals"] },
-    { group: "Machine Learning", icon: "🧠", items: ["PyTorch", "Hugging Face", "scikit-learn", "XGBoost", "NLP", "Computer vision"] },
-    { group: "Data & Retrieval", icon: "🗄️", items: ["PostgreSQL", "pgvector", "Pinecone", "Elasticsearch", "Pandas", "Spark"] },
-    { group: "Engineering & MLOps", icon: "⚙️", items: ["Python", "TypeScript", "FastAPI", "Docker", "Kubernetes", "AWS / GCP", "MLflow"] },
+    { group: "Generative AI & RAG", icon: "✨", items: ["LangChain", "LangGraph", "Hugging Face Transformers", "AWS Bedrock", "Ollama", "Prompt Engineering", "RAG Pipelines", "Intent Classification"] },
+    { group: "Search & Vector Stores", icon: "🔎", items: ["FAISS", "Qdrant", "Sentence Transformers", "RapidFuzz", "Semantic Search", "Fuzzy Matching"] },
+    { group: "Document Intelligence", icon: "📄", items: ["AWS Textract", "Tesseract", "Regex"] },
+    { group: "Data Science & ML", icon: "🧠", items: ["Scikit-learn", "Pandas", "NumPy"] },
+    { group: "BI & Visualization", icon: "📊", items: ["Power BI", "Apache Superset", "Cube.js", "MS Excel", "Matplotlib", "Plotly"] },
+    { group: "Languages, Data & Tools", icon: "⚙️", items: ["Python", "SQL", "MySQL", "SQL Server", "Redis", "FastAPI", "Git", "Jupyter"] },
   ],
 
   contactText:
-    "I'm open to new opportunities, collaborations and interesting AI problems. Whether you have a question or just want to say hi, my inbox is always open.",
+    "I'm looking for opportunities to apply semantic search, RAG and data engineering to real business problems. Whether you have a role, a project or a question, my inbox is open.",
 
   socials: {
-    github: "https://github.com/",
-    linkedin: "https://linkedin.com/in/",
+    github: "https://github.com/divyadeephan-91",
+    linkedin: "https://www.linkedin.com/in/mdivya-deephan/",
     x: "",
     huggingface: "",
   },
@@ -164,7 +179,8 @@ function render() {
   $("#logo-initials").textContent = p.initials;
   $("#photo-fallback").textContent = p.initials;
   $("#hero-tagline").textContent = p.tagline;
-  $("#resume-link").href = p.resume;
+  if (p.resume) $("#resume-link").href = p.resume;
+  else $("#resume-link").remove();
   $("#year").textContent = new Date().getFullYear();
 
   $("#hero-stats").innerHTML = p.stats
