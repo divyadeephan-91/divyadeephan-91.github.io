@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — AI Engineer</title>
+  <meta name="description" content="Portfolio of an AI engineer building LLM applications, ML systems and intelligent products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo"><span class="mono">&lt;</span><span id="logo-initials">YN</span><span class="mono">/&gt;</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="btn btn--small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <canvas id="neural-bg" aria-hidden="true"></canvas>
+      <div class="container hero__content">
+        <p class="hero__eyebrow mono">Hi, my name is</p>
+        <h1 class="hero__name" id="hero-name">Your Name</h1>
+        <h2 class="hero__role">I build <span class="gradient-text" id="typed-role">LLM applications</span><span class="caret">|</span></h2>
+        <p class="hero__tagline" id="hero-tagline"></p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn">View my work</a>
+          <a href="#" class="btn btn--ghost" id="resume-link" download>Download résumé</a>
+        </div>
+        <ul class="hero__stats" id="hero-stats"></ul>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">01.</span> About me</h2>
+        <div class="about">
+          <div class="about__text" id="about-text"></div>
+          <div class="about__photo">
+            <div class="about__photo-frame">
+              <img src="assets/profile.jpg" alt="Profile photo" id="profile-photo" onerror="this.parentElement.classList.add('no-photo')" />
+              <span class="about__photo-fallback" id="photo-fallback">YN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">02.</span> Featured projects</h2>
+        <div class="filters" id="project-filters" role="tablist"></div>
+        <div class="projects" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">03.</span> Experience</h2>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title"><span class="mono accent">04.</span> Skills &amp; tools</h2>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <p class="mono accent">05. What's next?</p>
+        <h2 class="contact__title">Let's build something intelligent.</h2>
+        <p class="contact__text" id="contact-text"></p>
+        <a class="btn btn--large" id="contact-email" href="#">Say hello</a>
+        <ul class="socials" id="socials"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono">Designed &amp; built by <span id="footer-name">Your Name</span> · <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
